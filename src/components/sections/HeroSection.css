@@ -1,0 +1,123 @@
+.hero-section {
+  position: relative;
+  isolation: isolate;
+  width: 1440px;
+  height: 749px;
+  overflow: hidden;
+  background: var(--color-surface-white, #fff);
+}
+
+.hero-section__display {
+  position: absolute;
+  z-index: var(--z-layout, 30);
+  top: 50px;
+  left: 64px;
+  width: 1298px;
+  height: 551px;
+  margin: 0;
+  overflow: visible;
+  color: var(--color-display-wash, #e0d0ba);
+  font-family: var(--font-display, Georgia, serif);
+  font-size: 150px;
+  font-stretch: condensed;
+  font-weight: 900;
+  letter-spacing: -8px;
+  line-height: 1.02;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.hero-section__display span { display: block; }
+
+.hero-section__jar,
+.hero-section__nuts,
+.hero-section__mark,
+.manifest-image--pending {
+  position: absolute;
+  display: block;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.hero-section__jar {
+  z-index: var(--z-media, 40);
+  top: 128px;
+  left: 552px;
+  width: 331px;
+  height: 373px;
+  object-position: center bottom;
+}
+
+.hero-section__nuts {
+  z-index: var(--z-overlay, 50);
+  top: 413px;
+  left: 224px;
+  width: 946px;
+  height: 183px;
+  object-position: center bottom;
+}
+
+.hero-section__mark {
+  z-index: var(--z-emphasis, 70);
+  top: 105px;
+  left: 1268px;
+  width: 59px;
+  height: 59px;
+}
+
+.hero-section__composition-trace {
+  position: absolute;
+  z-index: var(--z-layout, 30);
+  top: 128px;
+  left: 224px;
+  width: 946px;
+  height: 468px;
+  pointer-events: none;
+}
+
+.hero-section__action-row {
+  position: absolute;
+  z-index: var(--z-emphasis, 70);
+  top: 654px;
+  left: 365px;
+  display: flex;
+  width: 741px;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-ui, Arial, sans-serif);
+}
+
+.hero-section__action-row p {
+  width: 489px;
+  margin: 0;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 38px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.hero-section__cta {
+  display: flex;
+  width: 239px;
+  height: 59px;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--color-brand-navy, #344768);
+  color: #fff;
+  font-size: 23px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.hero-section__cta > span {
+  width: 27px;
+  height: 27px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.hero-section__cta--disabled { cursor: not-allowed; }

@@ -1,0 +1,25 @@
+# Dependency and build outputs
+node_modules/
+dist/
+coverage/
+.vite/
+.cache/
+.parcel-cache/
+
+# Local runtime or OS artifacts
+.DS_Store
+*.local
+*.log
+*.log*
+
+# User/system files that are capture or staging evidence only
+Webpage.png
+artifacts/
+
+# Optional IDE/editor folders
+.vscode/
+
+# Temporary or generated report/cache outputs
+*.tmp
+*.temp
+

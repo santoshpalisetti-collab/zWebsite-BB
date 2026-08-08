@@ -1,0 +1,74 @@
+:root {
+  --color-surface-white: #ffffff;
+  --color-surface-peach: #f0e3d6;
+  --color-brand-navy: #344768;
+  --color-brand-gold: #b59e6f;
+  --color-line-gold: #b59e6f;
+  --color-display-wash: #e0d0ba;
+  --color-text-dark: #000000;
+  --color-text-on-dark: #ffffff;
+  --color-accent-green: #62ad53;
+  --color-star-yellow: #e6c736;
+  --color-social-pink: #ca0088;
+  --color-focus-ring: #344768;
+
+  --font-display: Georgia, 'Times New Roman', serif;
+  --font-heading-serif: Georgia, 'Times New Roman', serif;
+  --font-ui: Arial, Helvetica, sans-serif;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-label: Arial, Helvetica, sans-serif;
+  --font-brand-mark: Georgia, 'Times New Roman', serif;
+
+  --reference-width: 1440px;
+  --page-max: 1440px;
+  --section-announcement-height: 60px;
+  --section-ticker-height: 61px;
+  --footer-closing-strip-height: 68px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+
+  --radius-pill: 9999px;
+  --radius-circle: 50%;
+  --radius-product-tile: 48px;
+  --radius-testimonial: 48px;
+  --radius-story-card: 32px;
+  --border-control: 2px;
+  --rule-thin: 1px;
+  --shadow-none: none;
+
+  --z-surface: 0;
+  --z-pattern: 10;
+  --z-edge-decor: 20;
+  --z-layout: 30;
+  --z-media: 40;
+  --z-overlay: 50;
+  --z-content: 60;
+  --z-emphasis: 70;
+
+  --duration-fast: 120ms;
+  --duration-standard: 240ms;
+  --easing-standard: ease-out;
+  --tap-target-min: 44px;
+}
+
+@theme inline {
+  --color-cream: var(--color-surface-white);
+  --color-peach: var(--color-surface-peach);
+  --color-navy: var(--color-brand-navy);
+  --color-gold: var(--color-brand-gold);
+  --color-display-wash: var(--color-display-wash);
+  --color-accent-green: var(--color-accent-green);
+  --font-display: var(--font-display);
+  --font-serif-heading: var(--font-heading-serif);
+  --font-ui: var(--font-ui);
+  --font-body: var(--font-body);
+  --font-label: var(--font-label);
+}

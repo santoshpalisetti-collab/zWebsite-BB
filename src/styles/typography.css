@@ -1,0 +1,31 @@
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-heading-serif {
+  font-family: var(--font-heading-serif);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-label {
+  font-family: var(--font-label);
+}
+
+.font-brand-mark {
+  font-family: var(--font-brand-mark);
+}
+
+.content-lines {
+  margin: 0;
+}
+
+.content-lines__line {
+  display: block;
+}
